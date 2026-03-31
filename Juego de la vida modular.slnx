@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Juego de la vida modular/Juego de la vida modular.vcxproj" />
+</Solution>
